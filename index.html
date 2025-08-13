@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Hello Telegram Game</title>
+  <style>
+    body {
+      text-align: center;
+      font-family: sans-serif;
+      background: #f8f9fa;
+      padding-top: 50px;
+    }
+    button {
+      font-size: 20px;
+      padding: 10px 20px;
+      background: #28a745;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <h1>Hello from Telegram Game!</h1>
+  <p>Click to send score</p>
+  <button onclick="sendScore()">Send Score</button>
+
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  <script>
+    function sendScore() {
+      // Just a placeholder — normally you'd call your server here
+      alert("Score sent!");
+      // In a real game, you'd call the Telegram API from your bot server:
+      // setGameScore(user_id, score)
+    }
+  </script>
+</body>
+</html>
